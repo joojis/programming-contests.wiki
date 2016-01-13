@@ -10,7 +10,7 @@
 ---
 [잔여 네트워크](잔여-네트워크)에서 출발점에서 도착점으로 가는 경로를 찾아 잔여 네트워크와 최대 유량을 갱신하며, 더 이상 경로를 찾을 수 없을때 알고리즘을 종료한다.
 
-Ford-Fulkerson의 방법은 경로를 찾는 구현에 대해서는 정해지지 않았으며, DFS, BFS를 사용하던 이는 모두 Ford-Fulkerson 방법이라 할 수 있다. Ford-Fulkerson 이후에 발표된 [Edmonds-Karp-알고리즘](Edmonds-Karp-알고리즘)의 경우 탐색 구현이 BFS로 정해져 있다. 때문에 일부는 Ford-Fulkerson을 DFS 구현, Edmonds-Karp를 BFS 구현으로 오해하기도 하는 것으로 보인다.
+Ford-Fulkerson의 방법은 경로를 찾는 구현에 대해서는 제시하지 않는다. 따라서 DFS, BFS 모두 Ford-Fulkerson 방법이라 할 수 있다. Ford-Fulkerson 이후에 발표된 [Edmonds-Karp-알고리즘](Edmonds-Karp-알고리즘)의 경우 탐색 구현을 BFS로 제시한다. 때문에 일부는 Ford-Fulkerson을 DFS 구현, Edmonds-Karp를 BFS 구현으로 오해하기도 하는 것으로 보인다.
 
 시간복잡도
 ---
